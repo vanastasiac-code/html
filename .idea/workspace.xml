@@ -6,10 +6,45 @@
   <component name="ChangeListManager">
     <list default="true" id="01f783a0-47e1-49a2-9c39-445c29d75f58" name="Changes" comment="">
       <change afterPath="$PROJECT_DIR$/GREENSHOP/style/reset.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GREENSHOP" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GREENSHOP/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GREENSHOP/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/login.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GREENSHOP/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/register.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GREENSHOP/style/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/style/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/films.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/hobbies.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/images/ball-of-wool.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/images/book.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/images/headphones.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/images/my_photo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/images/pirates_of__the_caribbean.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_basic/lesson02/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/Line.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/business-female.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/gradient.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/line1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/line2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/logo.footer.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/rectangle-circle.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/rectangle-green.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/rectangle-purple.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/rectangle__104.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/rectangle__106.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/img/rectangle__107.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/maket/style/main.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/Завдання 1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/Завдання 1/.idea/HTML курс.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/Завдання 1/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/Завдання 1/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/Завдання 1/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/Завдання 1/shuba.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/front_end_script/доступність сайту.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/programs/Git-2.53.0-64-bit.exe" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,7 +60,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/GREENSHOP" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
@@ -36,29 +71,29 @@
     <option name="showExcludedFiles" value="false" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "hw4__github",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "settings.editor.splitter.proportion": "0.269188",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;hw5__CSS&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;settings.editor.splitter.proportion&quot;: &quot;0.269188&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\New\Desktop\HTML курс\GREENSHOP" />
@@ -102,7 +137,7 @@
       <workItem from="1773316801473" duration="1781000" />
       <workItem from="1773318633410" duration="4998000" />
       <workItem from="1773423108996" duration="1561000" />
-      <workItem from="1773490557523" duration="4433000" />
+      <workItem from="1773490557523" duration="6199000" />
     </task>
     <servers />
   </component>
@@ -110,6 +145,32 @@
     <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="hw5_CSS" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+        <entry key="Paths">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="dir:C:/Users/New/Desktop/HTML курс/GREENSHOP" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
     <option name="TAB_STATES">
       <map>
         <entry key="MAIN">
