@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="01f783a0-47e1-49a2-9c39-445c29d75f58" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/GREENSHOP/style/reset.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GREENSHOP/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GREENSHOP/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GREENSHOP/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/register.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GREENSHOP/style/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/GREENSHOP/style/main.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/GREENSHOP" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="37slY0pUDQ0STeAe0Hh0jp9BjUA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="false" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "hw4__github",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "settings.editor.splitter.proportion": "0.269188",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\New\Desktop\HTML курс\GREENSHOP" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-WS-252.28238.10" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="01f783a0-47e1-49a2-9c39-445c29d75f58" name="Changes" comment="" />
+      <created>1767699709326</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767699709326</updated>
+      <workItem from="1767699712229" duration="3884000" />
+      <workItem from="1767721221958" duration="4639000" />
+      <workItem from="1767791600377" duration="4462000" />
+      <workItem from="1767872476369" duration="2186000" />
+      <workItem from="1767881754020" duration="1011000" />
+      <workItem from="1767882953061" duration="6000" />
+      <workItem from="1768304833340" duration="10790000" />
+      <workItem from="1768402611673" duration="5445000" />
+      <workItem from="1768824387746" duration="20721000" />
+      <workItem from="1768934836252" duration="131000" />
+      <workItem from="1769352566481" duration="14387000" />
+      <workItem from="1769541367531" duration="1569000" />
+      <workItem from="1770143307899" duration="3323000" />
+      <workItem from="1772215595808" duration="2104000" />
+      <workItem from="1772458079784" duration="967000" />
+      <workItem from="1772558865881" duration="1346000" />
+      <workItem from="1772738071989" duration="5545000" />
+      <workItem from="1772813187426" duration="644000" />
+      <workItem from="1772887175804" duration="19274000" />
+      <workItem from="1772980410182" duration="25000" />
+      <workItem from="1773148525034" duration="324000" />
+      <workItem from="1773316801473" duration="1781000" />
+      <workItem from="1773318633410" duration="4998000" />
+      <workItem from="1773423108996" duration="1561000" />
+      <workItem from="1773490557523" duration="3842000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
